@@ -12,8 +12,8 @@
 #include <QPainter>
 #include <QStyleOption>
 
-#include <kcategorizedsortfilterproxymodel.h>
-#include <kcategorizedview.h>
+#include "kcategorizedsortfilterproxymodel.h"
+#include "kcategorizedview.h"
 
 #include <cmath>
 
