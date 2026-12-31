@@ -95,7 +95,7 @@ void KTreeWidgetSearchLinePrivate::_k_rowsInserted(const QModelIndex &parentInde
 void KTreeWidgetSearchLinePrivate::_k_treeWidgetDeleted(QObject *object)
 {
     treeWidgets.removeAll(static_cast<QTreeWidget *>(object));
-    q->setEnabled(treeWidgets.isEmpty());
+    q->setEnabled(!treeWidgets.isEmpty());
 }
 
 void KTreeWidgetSearchLinePrivate::_k_slotColumnActivated(QAction *action)
