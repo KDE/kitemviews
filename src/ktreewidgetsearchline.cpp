@@ -51,16 +51,6 @@ public:
 // private slots
 ////////////////////////////////////////////////////////////////////////////////
 
-// Hack to make a protected method public
-class QTreeWidgetWorkaround : public QTreeWidget
-{
-public:
-    QTreeWidgetItem *itemFromIndex(const QModelIndex &index) const
-    {
-        return QTreeWidget::itemFromIndex(index);
-    }
-};
-
 void KTreeWidgetSearchLinePrivate::_k_rowsInserted(const QModelIndex &parentIndex, int start, int end) const
 {
     QAbstractItemModel *model = qobject_cast<QAbstractItemModel *>(q->sender());
@@ -80,9 +70,8 @@ void KTreeWidgetSearchLinePrivate::_k_rowsInserted(const QModelIndex &parentInde
         return;
     }
 
-    QTreeWidgetWorkaround *widgetW = static_cast<QTreeWidgetWorkaround *>(widget);
     for (int i = start; i <= end; ++i) {
-        if (QTreeWidgetItem *item = widgetW->itemFromIndex(model->index(i, 0, parentIndex))) {
+        if (QTreeWidgetItem *item = widget->itemFromIndex(model->index(i, 0, parentIndex))) {
             bool newHidden = !q->itemMatches(item, q->text());
             if (item->isHidden() != newHidden) {
                 item->setHidden(newHidden);
