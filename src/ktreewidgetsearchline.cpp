@@ -83,7 +83,7 @@ void KTreeWidgetSearchLinePrivate::_k_rowsInserted(const QModelIndex &parentInde
 
 void KTreeWidgetSearchLinePrivate::_k_treeWidgetDeleted(QObject *object)
 {
-    treeWidgets.removeAll(static_cast<QTreeWidget *>(object));
+    treeWidgets.removeAll(object);
     q->setEnabled(!treeWidgets.isEmpty());
 }
 
