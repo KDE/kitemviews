@@ -27,17 +27,17 @@ msgstr ""
 "X-Text-Markup: qtrich\n"
 "X-Qt-Contexts: true\n"
 
-#: ktreewidgetsearchline.cpp:213
+#: ktreewidgetsearchline.cpp:202
 msgctxt "KTreeWidgetSearchLine|@info:placeholder"
 msgid "Search…"
 msgstr "Søk …"
 
-#: ktreewidgetsearchline.cpp:420
+#: ktreewidgetsearchline.cpp:409
 msgctxt "KTreeWidgetSearchLine|@title:menu"
 msgid "Search Columns"
 msgstr "Søk i kolonner"
 
-#: ktreewidgetsearchline.cpp:422
+#: ktreewidgetsearchline.cpp:411
 msgctxt "KTreeWidgetSearchLine|@optipn:check"
 msgid "All Visible Columns"
 msgstr "Alle synlige kolonner"

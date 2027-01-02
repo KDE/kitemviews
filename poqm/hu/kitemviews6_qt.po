@@ -18,17 +18,17 @@ msgstr ""
 "X-Generator: Lokalize 24.07.70\n"
 "X-Qt-Contexts: true\n"
 
-#: ktreewidgetsearchline.cpp:213
+#: ktreewidgetsearchline.cpp:202
 msgctxt "KTreeWidgetSearchLine|@info:placeholder"
 msgid "Search…"
 msgstr "Keresés…"
 
-#: ktreewidgetsearchline.cpp:420
+#: ktreewidgetsearchline.cpp:409
 msgctxt "KTreeWidgetSearchLine|@title:menu"
 msgid "Search Columns"
 msgstr "Oszlop keresése"
 
-#: ktreewidgetsearchline.cpp:422
+#: ktreewidgetsearchline.cpp:411
 msgctxt "KTreeWidgetSearchLine|@optipn:check"
 msgid "All Visible Columns"
 msgstr "Minden látható oszlop"

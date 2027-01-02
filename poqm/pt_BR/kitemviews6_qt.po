@@ -30,17 +30,17 @@ msgstr ""
 "X-Generator: Lokalize 24.12.1\n"
 "X-Qt-Contexts: true\n"
 
-#: ktreewidgetsearchline.cpp:213
+#: ktreewidgetsearchline.cpp:202
 msgctxt "KTreeWidgetSearchLine|@info:placeholder"
 msgid "Search…"
 msgstr "Pesquisar…"
 
-#: ktreewidgetsearchline.cpp:420
+#: ktreewidgetsearchline.cpp:409
 msgctxt "KTreeWidgetSearchLine|@title:menu"
 msgid "Search Columns"
 msgstr "Pesquisar nas colunas"
 
-#: ktreewidgetsearchline.cpp:422
+#: ktreewidgetsearchline.cpp:411
 msgctxt "KTreeWidgetSearchLine|@optipn:check"
 msgid "All Visible Columns"
 msgstr "Todas as colunas visíveis"

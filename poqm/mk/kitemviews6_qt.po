@@ -30,21 +30,21 @@ msgstr ""
 "2;\n"
 "X-Qt-Contexts: true\n"
 
-#: ktreewidgetsearchline.cpp:213
+#: ktreewidgetsearchline.cpp:202
 #, fuzzy
 #| msgid "Search"
 msgctxt "KTreeWidgetSearchLine|@info:placeholder"
 msgid "Search…"
 msgstr "Барај"
 
-#: ktreewidgetsearchline.cpp:420
+#: ktreewidgetsearchline.cpp:409
 #, fuzzy
 #| msgid "Search Columns"
 msgctxt "KTreeWidgetSearchLine|@title:menu"
 msgid "Search Columns"
 msgstr "Колони за пребарување"
 
-#: ktreewidgetsearchline.cpp:422
+#: ktreewidgetsearchline.cpp:411
 #, fuzzy
 #| msgid "All Visible Columns"
 msgctxt "KTreeWidgetSearchLine|@optipn:check"

@@ -31,17 +31,17 @@ msgstr ""
 "X-Generator: Poedit 3.4.2\n"
 "X-Qt-Contexts: true\n"
 
-#: ktreewidgetsearchline.cpp:213
+#: ktreewidgetsearchline.cpp:202
 msgctxt "KTreeWidgetSearchLine|@info:placeholder"
 msgid "Search…"
 msgstr "Išči…"
 
-#: ktreewidgetsearchline.cpp:420
+#: ktreewidgetsearchline.cpp:409
 msgctxt "KTreeWidgetSearchLine|@title:menu"
 msgid "Search Columns"
 msgstr "Išči po stolpcih"
 
-#: ktreewidgetsearchline.cpp:422
+#: ktreewidgetsearchline.cpp:411
 msgctxt "KTreeWidgetSearchLine|@optipn:check"
 msgid "All Visible Columns"
 msgstr "Vsi vidni stolpci"
